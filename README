@@ -1,0 +1,22 @@
+# Olympic Medal Efficiency Analysis
+
+## Overview
+This project explores the relationship between country participation in the Olympic Games and medal outcomes. 
+The analysis focuses on medal efficiency (medals won per participation) for both Summer and Winter Olympics.
+
+## Dataset
+The dataset contains country-level participation and medal counts for Summer and Winter Olympic Games.
+
+## Methods
+- Data cleaning and type conversion
+- Correlation analysis
+- Feature engineering (efficiency metrics)
+- Exploratory data analysis using visualizations
+
+## Key Insight
+High participation does not necessarily translate to high medal efficiency. 
+Some countries participate frequently but win few medals, while others achieve high efficiency with fewer participations.
+
+## Status
+Exploratory analysis complete.  
+Further modeling and interpretation will be added in future work.
